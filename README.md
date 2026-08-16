@@ -11,6 +11,8 @@ columna por columna con el algoritmo DDA y se dibuja en un framebuffer de softwa
 
 **[Ver video de demostracion (20.5 s)](demo/prism-vaults-demo.m4v)**
 
+**Repositorio de entrega:** https://github.com/yehosuah/prism-vaults-raycaster
+
 ## Ejecutar
 
 Requiere una instalacion reciente de Rust. Desde esta carpeta:
@@ -125,17 +127,8 @@ reproducible (el modo de evaluacion normal permanece manual):
 PRISM_AUTODEMO=1 cargo run --release
 ```
 
-```bash
-git init
-git add .
-git commit -m "feat: complete Prism Vaults ray caster"
-git branch -M main
-git remote add origin https://github.com/TU_USUARIO/prism-vaults-raycaster.git
-git push -u origin main
-```
-
-No subas la pista comercial. Sube el video a YouTube/Drive y agrega su enlace al inicio de
-este README antes de entregar.
+El video comprimido ya esta incluido en `demo/prism-vaults-demo.m4v`. No subas la pista
+comercial: el `.gitignore` la mantiene local aunque se use durante la presentacion.
 
 ## Estructura
 
