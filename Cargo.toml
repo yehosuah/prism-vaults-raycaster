@@ -1,0 +1,15 @@
+[package]
+name = "prism-vaults-raycaster"
+version = "1.0.0"
+edition = "2021"
+description = "Ray caster jugable para el Proyecto 3 de Graficas por Computadora"
+
+[dependencies]
+gilrs = "0.11"
+macroquad = { version = "0.4", features = ["audio"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
+

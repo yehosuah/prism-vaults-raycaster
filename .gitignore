@@ -1,0 +1,8 @@
+/target/
+.DS_Store
+
+# Coloca aqui una pista adquirida legalmente para la bonificacion de Taylor Swift.
+# El juego la detecta automaticamente, pero no se redistribuye en GitHub.
+/assets/music/taylor_swift.ogg
+/assets/music/taylor_swift.wav
+
