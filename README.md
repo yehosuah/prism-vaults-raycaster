@@ -44,65 +44,6 @@ Las colisiones usan un cuerpo circular de ocho puntos, movimiento subdividido y 
 separada por ejes. Esto evita atravesar esquinas o paredes incluso durante una caida puntual
 de FPS.
 
-## Rubrica cubierta
-
-| Criterio | Implementacion |
-|---|---|
-| Laberinto diferente y grande | Tres laberintos deterministas distintos de `31 × 31`, cerrados y comprobados por tests |
-| Paredes diferentes | Ocho materiales procedurales: ladrillo, marmol, madera, turquesa, amatista, azulejo, lava y runas |
-| Estetica | Tres temas, niebla, sombreado, cielo, piso, vignette, scanlines, HUD y portales luminosos |
-| ≥15 FPS desplegados | Framebuffer interno de `400 × 225`, compilacion optimizada y contador visible |
-| Camara | Avance, retroceso, strafe y rotacion por teclado |
-| Rotacion horizontal con mouse | Mouse capturado durante el juego; sensibilidad horizontal |
-| Minimap | Overlay en la esquina superior derecha con jugador, direccion, prismas y portal |
-| Musica de fondo | Tema original CC0 incluido y reproducido en loop |
-| Taylor Swift | Carga automatica de una pista local del alumno; instrucciones abajo |
-| Efectos de sonido | Pasos, seleccion, recoleccion y victoria sintetizados para el proyecto |
-| Sprite animada | Prismas flotantes, fuegos fatuos y portal con pulso/remolino |
-| Bienvenida | Portada animada con instrucciones y estado de control/audio |
-| Multiples niveles | Selector de tres bovedas, cada una con semilla y paleta propia |
-| Exito | Pantalla de victoria con tiempo y prismas al completar el objetivo |
-| Control | Soporte de gamepads mediante `gilrs`, con deadzone y deteccion en pantalla |
-| Hardware no tradicional | Perfil y guia de ejecucion nativa para Raspberry Pi 4/5 |
-
-## Bonificacion de musica de Taylor Swift
-
-Una grabacion comercial no se puede redistribuir legalmente en un repositorio publico. Si
-posees una pista y su uso para la demostracion esta permitido, conviertela a OGG o WAV y
-guardala con uno de estos nombres:
-
-```text
-assets/music/taylor_swift.ogg
-assets/music/taylor_swift.wav
-```
-
-Ambos archivos estan excluidos por `.gitignore`. Al iniciar, la portada dira
-`Taylor Swift (archivo local, no redistribuido)` y esa pista reemplazara automaticamente el
-tema incluido. Un ejemplo de conversion con `ffmpeg` es:
-
-```bash
-mkdir -p assets/music
-ffmpeg -i "/ruta/a/tu-pista-adquirida.m4a" -ac 1 -ar 22050 assets/music/taylor_swift.ogg
-```
-
-## Raspberry Pi 4/5
-
-Este es el camino mas directo para optar al criterio de hardware distinto a una computadora
-tradicional. Raspberry Pi OS de 64 bits es recomendado.
-
-```bash
-sudo apt update
-sudo apt install -y build-essential pkg-config libudev-dev libasound2-dev \
-  libx11-dev libxi-dev libgl1-mesa-dev
-curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-source "$HOME/.cargo/env"
-cargo run --release
-```
-
-Conecta la Pi por HDMI, enlaza un control USB/Bluetooth y graba una toma donde se vean la Pi,
-el control y la pantalla. El contador debe permanecer visible. La resolucion interna baja
-permite conservar un framerate fluido aun cuando la salida HDMI sea 1080p.
-
 ## Verificacion
 
 ```bash
