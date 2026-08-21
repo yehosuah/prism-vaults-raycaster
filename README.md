@@ -1,6 +1,6 @@
 # Prism Vaults — Ray Caster
 
-Proyecto 3 de Graficas por Computadora: un ray caster escrito en Rust que renderiza un
+Proyecto de Graficas por Computadora: un ray caster escrito en Rust que renderiza un
 laberinto 3D completo, jugable y con colisiones. No usa un motor 3D; la escena se calcula
 columna por columna con el algoritmo DDA y se dibuja en un framebuffer de software.
 
