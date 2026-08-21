@@ -58,11 +58,8 @@ los ocho materiales y cantidad de prismas.
 
 ## Video y entrega
 
-Consulta [VIDEO_GUIDE.md](VIDEO_GUIDE.md) para una toma corta que demuestra cada punto sin
-olvidar el FPS ni la colision. Para publicar:
-
 El proyecto tambien incluye un recorrido automatico pensado solamente para obtener una toma
-reproducible (el modo de evaluacion normal permanece manual):
+reproducible:
 
 ```bash
 PRISM_AUTODEMO=1 cargo run --release
